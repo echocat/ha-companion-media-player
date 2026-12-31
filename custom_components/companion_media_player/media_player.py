@@ -291,13 +291,13 @@ class MediaPlayer(MediaPlayerEntity):
     def media_duration(self) -> int | None:
         """Return the duration of current media in seconds."""
         session = self.selected_session
-        return session.duration / 1000 if session else None
+        return session.duration / 1000 if session and session.duration is not None else None
 
     @property
     def media_position(self) -> int | None:
         """Return the position of current media in seconds."""
         session = self.selected_session
-        return session.position / 1000 if session else None
+        return session.position / 1000 if session and session.position is not None else None
 
     @property
     def media_position_updated_at(self) -> Any:
