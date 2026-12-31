@@ -18,6 +18,7 @@ This project uses [VS Code DevContainers](https://code.visualstudio.com/docs/dev
 ## Dev Workflow
 
 - **Code changes**: Edit files in `custom_components/companion_media_player/` — they're symlinked into HA's config
+- **Run tests**: `python3 -m unittest discover -s tests`
 - **Restart HA**: Run `pkill -f hass; .devcontainer/post-start.sh` in the terminal
 - **View logs**: `tail -f /tmp/hass.log`
 - **Debug logs**: Already enabled for `custom_components.companion_media_player` via `/config/configuration.yaml`

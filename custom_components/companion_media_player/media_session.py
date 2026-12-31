@@ -202,8 +202,8 @@ class MediaSessions:
                     title=title,
                     artist=attrs[f"{ENTITY_ATTR_PREFIX_ARTIST}{package_name}"],
                     album=attrs[f"{ENTITY_ATTR_PREFIX_ALBUM}{package_name}"],
-                    duration=parse_int(attrs[f"{ENTITY_ATTR_PREFIX_DURATION}{package_name}"]),
-                    position=parse_int(attrs[f"{ENTITY_ATTR_PREFIX_PLAYBACK_POSITION}{package_name}"]),
+                    duration=parse_int(attrs.get(f"{ENTITY_ATTR_PREFIX_DURATION}{package_name}")),
+                    position=parse_int(attrs.get(f"{ENTITY_ATTR_PREFIX_PLAYBACK_POSITION}{package_name}")),
                     last_updated=now,
                 )
 
